@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" font-family="sans-serif" font-size="12">
+<rect width="640" height="420" fill="white"/>
+<rect x="40" y="40" width="560" height="340" fill="none" stroke="#999"/>
+<clipPath id="plot"><rect x="40" y="40" width="560" height="340"/></clipPath>
+<circle cx="452.3" cy="315.5" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="521.1" cy="291.8" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="539.5" cy="301.5" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="508.1" cy="311.7" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="532.0" cy="321.4" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="476.0" cy="292.9" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="472.9" cy="322.4" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="491.3" cy="290.1" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="470.8" cy="344.1" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="489.4" cy="321.2" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="556.9" cy="315.6" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="514.9" cy="288.3" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="488.8" cy="332.5" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="481.1" cy="297.5" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="557.3" cy="305.7" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="500.4" cy="303.1" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="560.5" cy="308.6" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="508.4" cy="287.0" r="3" fill="#888" fill-opacity="0.4"/>
+<circle cx="272.3" cy="166.5" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="409.2" cy="71.6" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="120.4" cy="233.5" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="99.8" cy="284.4" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="268.7" cy="167.7" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="56.4" cy="299.0" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="53.3" cy="310.1" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="232.2" cy="190.4" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="214.1" cy="220.1" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="382.4" cy="85.2" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="274.9" cy="166.2" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="231.9" cy="164.8" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="225.5" cy="178.8" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="132.4" cy="254.7" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="44.4" cy="301.2" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="111.8" cy="274.6" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="298.4" cy="122.0" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="114.9" cy="266.2" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="178.0" cy="212.4" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="41.4" cy="340.3" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="349.9" cy="100.4" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="97.7" cy="309.8" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="139.9" cy="287.8" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="368.7" cy="100.1" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="230.3" cy="205.0" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="356.3" cy="99.6" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="278.8" cy="112.6" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="316.9" cy="145.1" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="74.2" cy="305.5" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="242.0" cy="176.1" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="229.6" cy="179.1" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="365.3" cy="99.9" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="174.9" cy="229.4" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="263.3" cy="152.3" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="62.1" cy="292.0" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="184.7" cy="238.4" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="160.6" cy="236.7" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="96.1" cy="278.2" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="344.8" cy="130.5" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="181.7" cy="216.0" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="405.4" cy="85.7" r="3" fill="#333" fill-opacity="0.9"/>
+<circle cx="260.3" cy="149.3" r="3" fill="#333" fill-opacity="0.9"/>
+<line x1="40.0" y1="222.8" x2="600.0" y2="245.1" stroke="#d62728" stroke-width="2" clip-path="url(#plot)"/>
+<text x="50" y="58" fill="#d62728">OLS: y = 3.98 − 0.047 x</text>
+<line x1="40.0" y1="223.4" x2="600.0" y2="251.3" stroke="#ff7f0e" stroke-width="2" clip-path="url(#plot)"/>
+<text x="50" y="74" fill="#ff7f0e">Huber: y = 3.96 − 0.059 x</text>
+<line x1="40.0" y1="319.5" x2="600.0" y2="-64.2" stroke="#2ca02c" stroke-width="2" clip-path="url(#plot)"/>
+<text x="50" y="90" fill="#2ca02c">LTS: y = 0.92 + 0.810 x</text>
+<line x1="40.0" y1="319.1" x2="600.0" y2="-63.1" stroke="#1f77b4" stroke-width="2" clip-path="url(#plot)"/>
+<text x="50" y="106" fill="#1f77b4">MM: y = 0.93 + 0.806 x</text>
+</svg>
